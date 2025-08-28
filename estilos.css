@@ -1,0 +1,155 @@
+html{ scrollbar-gutter: stable; }
+html, body.login-fondo{ height:100%; }
+
+body.login-fondo{
+  background-image:url("https://wallpapers.com/images/hd/cute-aesthetic-tree-8-bit-aqw5erehju889dx6.jpg");
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed; 
+  position: relative;
+}
+
+body.login-fondo::before{
+  content:"";
+  position:fixed; inset:0;
+  background: linear-gradient(180deg, rgba(255,255,255,.25), rgba(0,0,0,.45));
+  pointer-events:none;
+  z-index:0;
+}
+
+main{
+  min-height:100dvh;
+  display:grid;
+  place-items:center;
+  padding:24px;
+  position:relative;
+  z-index:1;
+}
+
+.login-panel{
+  width:min(520px, 92vw);
+  margin: 0 auto;
+  display:grid; gap:12px;
+  padding:26px 22px 20px;
+  background: rgba(255,255,255,.60);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.75);
+  border-radius:14px;
+  box-shadow: 0 8px 32px rgba(0,0,0,.25);
+  transform: translateZ(0);
+}
+
+body.login-fondo main{
+  min-height:100svh;             
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:clamp(16px, 5vw, 32px);
+}
+
+.login-panel label{
+  display:block;
+  margin:6px 2px 6px;
+  font-weight:700;
+  color:#111827;
+}
+
+.login-panel input{
+  display:block;
+  width:100%;
+  height:46px;
+  padding:10px 12px;
+  border:2px solid #c7b8ff;         
+  background: rgba(255,255,255,.95);
+  color:#111;
+  border-radius:10px;
+  outline:none;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .05s;
+}
+
+.login-panel input:focus{
+  border-color:#8b5cf6;               
+  box-shadow:0 0 0 4px rgba(139,92,246,.25);
+}
+
+#btnIngresar{
+  justify-self:center;
+  margin-top:14px;
+  padding:10px 22px;
+  border:0;
+  border-radius:9999px;
+  color:white;
+  font-weight:700;
+  cursor:pointer;
+  background: linear-gradient(180deg,#f0abfc,#d946ef);
+  box-shadow:0 8px 18px rgba(217,70,239,.35);
+  transition: transform .08s ease, filter .15s ease;
+}
+#btnIngresar:hover{ transform: translateY(-1px); filter:brightness(1.05); }
+#btnIngresar:active{ transform: translateY(0); filter:brightness(.98); }
+
+@media screen and (max-width: 1366px) {
+  .login-panel{
+    width:min(480px,80vw);
+    padding:24px 20px;
+  }
+  .login-panel input,
+  #btnIngresar{
+    font-size:1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .login-panel{
+    width:90%;
+    padding:22px 18px;
+  }
+  .login-panel input,
+  #btnIngresar{
+    font-size:1rem;
+    padding:12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .login-panel{
+    width:100%;
+    padding:18px 14px;
+  }
+  .login-panel input,
+  #btnIngresar{
+    font-size:.95rem;
+    padding:10px;
+  }
+}
+
+.top.only-user{
+  max-width:1060px;
+  margin:12px auto 8px;
+  padding:0 20px;
+  display:flex;
+  justify-content:flex-end;   
+  align-items:center;
+}
+
+body.login-fondo > main{
+  position: fixed;      
+  inset: 0;             
+  display: grid;
+  place-items: center;  
+  padding: 24px;        
+  z-index: 1;           
+}
+
+.login-panel{
+  margin: 0;               
+  width: min(520px, 92vw);  
+  transform: none !important;
+  left: auto; right: auto; top: auto; bottom: auto; 
+}
+
+body.login-fondo main *{
+  box-sizing: border-box;
+}

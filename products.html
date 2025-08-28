@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Categorías</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link rel="stylesheet" href="estilosautos.css" />
+</head>
+<body class="pg">
+  <!-- Barra superior GRIS con título a la izquierda y usuario + Salir a la derecha -->
+  <header class="pagebar">
+    <div class="bar-inner">
+      <h1 class="title">Categorías:</h1>
+      <div class="bar-right">
+        <span id="usuarioActual" class="user-badge"></span>
+        <button id="btnSalir" class="salir-btn" type="button">Salir</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Grid de tarjetas -->
+    <div id="productos-container" class="cards" aria-live="polite"></div>
+  </main>
+
+  <script type="module" src="products.js"></script>
+</body>
+</html>
